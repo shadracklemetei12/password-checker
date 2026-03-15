@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Password-Checker</title>
+</head>
+
+<body>
+    <div class="container">
+
+        <h2>Create Password</h2>
+
+        <div class="password-box">
+
+            <input type="password" id="password" placeholder="Enter your password">
+
+            <span id="togglePassword">👁</span>
+
+        </div>
+
+        <div class="strength-bar">
+            <div id="strength"></div>
+        </div>
+
+        <p id="strength-text"></p>
+
+        <ul class="rules">
+
+            <li id="length">At least 8 characters</li>
+
+            <li id="uppercase">Contains uppercase letter</li>
+
+            <li id="lowercase">Contains lowercase letter</li>
+
+            <li id="number">Contains a number</li>
+
+            <li id="special">Contains special character</li>
+
+        </ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
